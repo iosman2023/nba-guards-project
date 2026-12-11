@@ -1,0 +1,9 @@
+Rk,Player,Age,Team,Pos,G,MP,3P,3PA,AST,TOV,PTS
+1,Guard One,25,BOS,PG,50,30.0,2.0,5.0,6.0,2.0,20.0
+2,Traded Guard,27,2TM,SG,60,25.0,1.0,3.0,3.0,1.0,12.0
+2,Traded Guard,27,BOS,SG,30,25.0,1.0,3.0,3.0,1.0,12.0
+2,Traded Guard,27,LAL,SG,30,25.0,1.0,3.0,3.0,1.0,12.0
+Rk,Player,Age,Team,Pos,G,MP,3P,3PA,AST,TOV,PTS
+3,Big Man,30,LAL,C,70,30.0,0.0,0.0,2.0,2.0,15.0
+4,Bench Guard,22,LAL,PG,10,8.0,0.5,1.0,1.0,1.0,3.0
+,League Average,26,,,,20.0,1.0,3.0,2.0,1.0,10.0
