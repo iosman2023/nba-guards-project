@@ -78,7 +78,8 @@ def is_season_total(players: pd.DataFrame) -> pd.Series:
     for players who were traded.
     """
     is_combined = players['Team'].str.match(r'^(TOT|\dTM)$', na=False)
-    row_counts = players.groupby(['Player', 'Season'])['Team'].transform('count')
+    player_seasons = players.groupby(['Player', 'Season'])['Team']
+    row_counts = player_seasons.transform('count')
     return is_combined | (row_counts == 1)
 
 
@@ -99,7 +100,8 @@ def clean_standings(standings: pd.DataFrame) -> pd.DataFrame:
     that is True when the team won more games than it lost.
     """
     standings = standings.copy()
-    standings['Team_Name'] = standings['Team'].str.replace('*', '', regex=False)
+    team_names = standings['Team'].str.replace('*', '', regex=False)
+    standings['Team_Name'] = team_names
     standings['Team'] = standings['Team_Name'].map(TEAM_ABBREVIATIONS)
     standings['W'] = pd.to_numeric(standings['W'], errors='coerce')
     standings['L'] = pd.to_numeric(standings['L'], errors='coerce')
